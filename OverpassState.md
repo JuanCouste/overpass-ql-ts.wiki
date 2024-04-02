@@ -39,5 +39,5 @@ Warning **names are not the happiest**
 [OverpassQueryFilter]: https://github.com/JuanCouste/overpass-ql-ts/wiki/OverpassQueryFilter
 
 Follow with [OverpassQueryFilter]
-Follow with ComposableOverpassStatement
-Follow with AndChainableOverpassStatement
+Follow with [ComposableOverpassStatement](https://github.com/JuanCouste/overpass-ql-ts/wiki/ComposableOverpassStatement)
+Follow with [AndChainableOverpassStatement](https://github.com/JuanCouste/overpass-ql-ts/wiki/AndChainableOverpassStatement)
