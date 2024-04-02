@@ -9,14 +9,22 @@ All of those can receive an interpreter and status url, to point to any overpass
   ```javascript
   api.execQuery("[out:json]; node(1); out body;");
   
-  const query = api.buildQuery(s => s.node.byId(1), { verbosity: OverpassOutputVerbosity.Body }, { format: OverpassFormat.JSON } );
+  const query = api.buildQuery(
+    s => s.node.byId(1),
+    { verbosity: OverpassOutputVerbosity.Body },
+    { format: OverpassFormat.JSON }
+  );
   // ...
   api.execQuery(query);
   ```
 * [OverpassApiObject].**exec** & [OverpassApiObject].**execJson**  
   You can execute a declaratively built query
   ```javascript
-  api.exec({ format: OverpassFormat.JSON }, s => s.node.byId(1), { verbosity: OverpassOutputVerbosity.Body });
+  api.exec(
+    { format: OverpassFormat.JSON },
+    s => s.node.byId(1),
+    { verbosity: OverpassOutputVerbosity.Body }
+  );
 
   api.execJson(s => s.node.byId(1), { verbosity: OverpassOutputVerbosity.Body });
   ```
