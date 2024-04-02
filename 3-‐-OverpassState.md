@@ -36,7 +36,7 @@ Warning **names are not the happiest**
 
 [OverpassState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
 [OverpassTargetState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
-[OverpassQueryFilter]: https://github.com/JuanCouste/overpass-ql-ts/wiki/OverpassQueryFilter
+[OverpassQueryFilter]: https://github.com/JuanCouste/overpass-ql-ts/wiki/4-%E2%80%90-OverpassQueryFilter
 
 Follow with [OverpassQueryFilter]  
 Follow with [ComposableOverpassStatement](https://github.com/JuanCouste/overpass-ql-ts/wiki/ComposableOverpassStatement)  
