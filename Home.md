@@ -1,6 +1,6 @@
 We'll cover how [standard queries](https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL) relate to [overpass-ql-ts](https://github.com/JuanCouste/overpass-ql-ts) queries.
 
-### Introduction
+## Introduction
 
 In order to write queries you will need to have an instance of **[OverpassApiObject]**.  
 This represents an overpass-api you can execute queries on, you can get one with DefaultOverpassApi.  
