@@ -1,5 +1,3 @@
-# Welcome to the overpass-ql-ts wiki!
-
 We'll cover how [standard queries](https://wiki.openstreetmap.org/wiki/Overpass_API/Overpass_QL) relate to [overpass-ql-ts](https://github.com/JuanCouste/overpass-ql-ts) queries.
 
 ### Introduction
