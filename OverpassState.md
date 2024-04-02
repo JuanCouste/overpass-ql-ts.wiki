@@ -11,7 +11,31 @@ s.node.byId(1);
 s.byId("node", 1);
 s.byId(OverpassQueryTarget.Node, 1);
 ```
-The difference is the last one can be used with functions & parameters => ParamItem<OverpassQueryTarget>
- 
+The difference is the last one can be used with functions & parameters => ParamItem\<OverpassQueryTarget\>
+
+Warning **names are not the happiest**
+* [OverpassTargetState].**query**  
+  Represents equals, not equals, exits, not exits and regexp matches  
+  Follow with [OverpassQueryFilter]
+* [OverpassTargetState].**bbox**
+  ```javascript
+  s.node.bbox([10, 11, 12, 13]) // node(10, 11, 12, 13)
+  ```
+* [OverpassTargetState].**byId**
+  ```javascript
+  s.node.byId(1) // node(1)
+  ```
+* [OverpassTargetState].**inside**
+  ```javascript
+  s.node.inside([[10, 11], [12, 13]) // node(poly:"10 11 12 13")
+  ```
+* [OverpassTargetState].**filter**
+  ```javascript
+  s.node.filter(e => e.id().eq(1)) // node(if: (id() == 1))
+  ```
+
 [OverpassState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
 [OverpassTargetState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
+[OverpassQueryFilter]: https://github.com/JuanCouste/overpass-ql-ts/wiki/OverpassQueryFilter
+
+Follow with [OverpassQueryFilter]
