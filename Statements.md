@@ -14,6 +14,7 @@ s.byId(OverpassQueryTarget.Node, 1);
 The difference is the last one can be used with functions & parameters => ParamItem\<OverpassQueryTarget\>
 
 Warning **names are not the happiest**
+* [OverpassTargetState].**query** `deprecated use *byTags*`
 * [OverpassTargetState].**byTags**  
   ```javascript
   s.node.byTags({ name: "SomeName" }) // node ["name"="SomeName"]
@@ -36,8 +37,8 @@ Warning **names are not the happiest**
   s.node.filter(e => e.id().eq(1)) // node(if: (id() == 1))
   ```
 
+[OverpassTargetState]: [OverpassState]
 [OverpassState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
-[OverpassTargetState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
 [Tags]: https://github.com/JuanCouste/overpass-ql-ts/wiki/Tags
 
 Follow with [Tags]  
