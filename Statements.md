@@ -30,7 +30,7 @@ Warning **names are not the happiest**
   ```
 * [OverpassTargetState].**inside**
   ```javascript
-  s.node.inside([[10, 11], [12, 13]) // node(poly:"10 11 12 13")
+  s.node.inside([[10, 11], [12, 13]]) // node(poly:"10 11 12 13")
   ```
 * [OverpassTargetState].**filter**  
   filter expects a callback that returns an [OverpassEvaluator]<boolean>
