@@ -15,8 +15,10 @@ The difference is the last one can be used with functions & parameters => ParamI
 
 Warning **names are not the happiest**
 * [OverpassTargetState].**byTags**  
-  Represents equals, not equals, exits, not exits and regexp matches  
-  Follow with [Tags]
+  ```javascript
+  s.node.byTags({ name: "SomeName" }) // node ["name"="SomeName"]
+  ```
+  Checkout [Tags]
 * [OverpassTargetState].**bbox**
   ```javascript
   s.node.bbox([10, 11, 12, 13]) // node(10, 11, 12, 13)
