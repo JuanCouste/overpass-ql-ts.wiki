@@ -14,7 +14,7 @@ s.byId(OverpassQueryTarget.Node, 1);
 The difference is the last one can be used with functions & parameters => ParamItem\<OverpassQueryTarget\>
 
 Warning **names are not the happiest**
-* [OverpassTargetState].**query**  
+* [OverpassTargetState].**byTags**  
   Represents equals, not equals, exits, not exits and regexp matches  
   Follow with [Tags]
 * [OverpassTargetState].**bbox**
@@ -38,6 +38,6 @@ Warning **names are not the happiest**
 [OverpassTargetState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
 [Tags]: https://github.com/JuanCouste/overpass-ql-ts/wiki/Tags
 
-Follow with [OverpassQueryFilter]  
+Follow with [Tags]  
 Follow with [ComposableOverpassStatement](https://github.com/JuanCouste/overpass-ql-ts/wiki/5-%E2%80%90-ComposableOverpassStatement)  
 Follow with [AndChainableOverpassStatement](https://github.com/JuanCouste/overpass-ql-ts/wiki/6-%E2%80%90-AndChainableOverpassStatement)  
