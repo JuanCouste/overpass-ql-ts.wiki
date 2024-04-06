@@ -2,4 +2,5 @@
 * ### [Statements](https://github.com/JuanCouste/overpass-ql-ts/wiki/Statements)
   * ### [Tags](https://github.com/JuanCouste/overpass-ql-ts/wiki/Tags)
   * ### [Composing](https://github.com/JuanCouste/overpass-ql-ts/wiki/Composing)
+* ### [Functions](https://github.com/JuanCouste/overpass-ql-ts/wiki/Functions)
 * ### [Evaluators](https://github.com/JuanCouste/overpass-ql-ts/wiki/Evaluators)
