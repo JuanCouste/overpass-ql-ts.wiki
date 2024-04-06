@@ -1,5 +1,5 @@
-[OverpassState] is composed of several interfaces that represents cohesive things you can do with statements.  
-With overpass-api you have sets that hold the state of your query, this class sort-of represents that.  
+[OverpassState] is composed of several interfaces that expose cohesive things you can do with statements.  
+With overpass-api you have sets that hold the state of your query, this type sort-of represents that.  
 It may in the future do some checks regarding use of sets, that are currently not implemented.  
 ie: not allowing using a set that was not initialized
 
