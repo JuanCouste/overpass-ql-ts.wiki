@@ -32,7 +32,7 @@ Warning **names are not the happiest**
   ```javascript
   s.node.inside([[10, 11], [12, 13]) // node(poly:"10 11 12 13")
   ```
-* [OverpassTargetState].**filter**
+* [OverpassTargetState].**filter**  
   filter expects a callback that returns an [OverpassEvaluator]<boolean>
   ```javascript
   s.node.filter(e => e.id().eq(1)) // node(if: (id() == 1))
