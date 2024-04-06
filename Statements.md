@@ -16,7 +16,7 @@ The difference is the last one can be used with functions & parameters => ParamI
 Warning **names are not the happiest**
 * [OverpassTargetState].**query**  
   Represents equals, not equals, exits, not exits and regexp matches  
-  Follow with [OverpassQueryFilter]
+  Follow with [Tags]
 * [OverpassTargetState].**bbox**
   ```javascript
   s.node.bbox([10, 11, 12, 13]) // node(10, 11, 12, 13)
@@ -36,7 +36,7 @@ Warning **names are not the happiest**
 
 [OverpassState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
 [OverpassTargetState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
-[OverpassQueryFilter]: https://github.com/JuanCouste/overpass-ql-ts/wiki/4-%E2%80%90-OverpassQueryFilter
+[Tags]: https://github.com/JuanCouste/overpass-ql-ts/wiki/Tags
 
 Follow with [OverpassQueryFilter]  
 Follow with [ComposableOverpassStatement](https://github.com/JuanCouste/overpass-ql-ts/wiki/5-%E2%80%90-ComposableOverpassStatement)  
