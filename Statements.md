@@ -37,8 +37,8 @@ Warning **names are not the happiest**
   s.node.filter(e => e.id().eq(1)) // node(if: (id() == 1))
   ```
 
-[OverpassTargetState][OverpassState]
 [OverpassState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
+[OverpassTargetState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
 [Tags]: https://github.com/JuanCouste/overpass-ql-ts/wiki/Tags
 
 Follow with [Tags]  
