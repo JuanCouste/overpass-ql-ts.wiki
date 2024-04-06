@@ -33,13 +33,16 @@ Warning **names are not the happiest**
   s.node.inside([[10, 11], [12, 13]) // node(poly:"10 11 12 13")
   ```
 * [OverpassTargetState].**filter**
+  filter expects a callback that returns an [OverpassEvaluator]<boolean>
   ```javascript
   s.node.filter(e => e.id().eq(1)) // node(if: (id() == 1))
   ```
+  Checkout [Evaluators]
 
 [OverpassState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
 [OverpassTargetState]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/state.ts
 [Tags]: https://github.com/JuanCouste/overpass-ql-ts/wiki/Tags
+[Evaluators]: https://github.com/JuanCouste/overpass-ql-ts/wiki/Evaluators
+[OverpassEvaluator]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/parts/evaluator/evaluator.ts
 
-Follow with [Tags]  
 Follow with [Composing](https://github.com/JuanCouste/overpass-ql-ts/wiki/Composing)  
