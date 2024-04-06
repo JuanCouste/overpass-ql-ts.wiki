@@ -42,5 +42,4 @@ Warning **names are not the happiest**
 [Tags]: https://github.com/JuanCouste/overpass-ql-ts/wiki/Tags
 
 Follow with [Tags]  
-Follow with [ComposableOverpassStatement](https://github.com/JuanCouste/overpass-ql-ts/wiki/5-%E2%80%90-ComposableOverpassStatement)  
-Follow with [AndChainableOverpassStatement](https://github.com/JuanCouste/overpass-ql-ts/wiki/6-%E2%80%90-AndChainableOverpassStatement)  
+Follow with [Composing](https://github.com/JuanCouste/overpass-ql-ts/wiki/Composing)  
