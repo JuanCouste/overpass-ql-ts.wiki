@@ -1,2 +1,1 @@
-## WIP 🚧👷🏻🚧
-Todo
+Some statements are [ComposableOverpassStatement] wich means they can be used in unions/difference or redirected to a set.
