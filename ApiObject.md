@@ -39,6 +39,6 @@ All of those can receive an interpreter and status url, to point to any overpass
   To have the best type inference / experience, just use ParamItem,  
   unless you'll store the function somewhere that needs typing so use OverpassApiFunction
 
-Follow with [OverpassState](https://github.com/JuanCouste/overpass-ql-ts/wiki/State)
+Follow with [Statements](https://github.com/JuanCouste/overpass-ql-ts/wiki/Statements)
 
 [OverpassApiObject]: https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/object.ts
