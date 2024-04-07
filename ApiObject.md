@@ -37,7 +37,8 @@ All of those can receive an interpreter and status url, to point to any overpass
   getById(1);
   ```
   To have the best type inference / experience, just use ParamItem,  
-  unless you'll store the function somewhere that needs typing so use OverpassApiFunction
+  unless you'll store the function somewhere that needs typing so use [OverpassApiFunction](https://github.com/JuanCouste/overpass-ql-ts/blob/chaining/src/model/api/object.ts).  
+  Checkout [Functions](https://github.com/JuanCouste/overpass-ql-ts/wiki/Functions)
 
 Follow with [Statements](https://github.com/JuanCouste/overpass-ql-ts/wiki/Statements)
 
