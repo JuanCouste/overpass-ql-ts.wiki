@@ -5,7 +5,8 @@ api.execJson(
 			.byTags({ capital: /yes/ })
 			.and((c) => c.bbox([10, -5, 11, -4]))
 			.and((c) =>
-				c.filter((e) => e.hasTag("population").and(e.getTag("population").parseNumber().gt(100000))),
+				c.filter((e) => e.hasTag("population")
+					.and(e.getTag("population").parseNumber().gt(100000))),
 			),
 	{ geoInfo: OverpassOutputGeoInfo.Geometry },
 	{ timeout: 25 },
